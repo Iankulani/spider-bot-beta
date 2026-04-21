@@ -23,3 +23,5 @@ cd spider-bot-beta
 ```bash
 python spider-bot-beta.py
 ```
+
+[![Star History Chart](https://api.star-history.com/svg?repos=Iankulani/Accurate-Cyber-Defense-Network-Traffic-Analysis-Tool&type=Date)](https://star-history.com/#Iankulani/Accurate-Cyber-Defense-Network-Traffic-Analysis-Tool&Date)
